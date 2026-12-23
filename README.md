@@ -60,10 +60,10 @@ python3 seedance_cost.py 108000 1.925 5
 
 That is $0.2079 for one 5-second clip, or $0.21 rounded ($0.38 list). Ten drafts with no retries are $2.0790, or $2.08. Seedance 2.0 is not the newest Seedance version; the 2.5 and 2.6 IDs exist with separate rates. The 108,000-token figure is formula-based for Mini; our own five runs on 2.0 Fast each reported 108,900 output tokens, so read `usage.completion_tokens` from the response.
 
-If you want to inspect the model pages in ModelTunnel (each link opens a sign-in page):
+Model guides on ModelTunnel (readable without an account):
 
-- Seedream 5.5: https://modeltunnel.ai/chat?ref=G2PC6AE4&ch=gh_sdrm
-- Seedance 2.0 Mini: https://modeltunnel.ai/chat?ref=G2PC6AE4&ch=gh_sdance
+- Seedream 5.5: https://modeltunnel.ai/blog/seedream-5-5-model-guide?ref=G2PC6AE4&ch=gh_sdrm
+- Seedance 2.0 Mini: https://modeltunnel.ai/blog/seedance-2-0-mini-model-guide?ref=G2PC6AE4&ch=gh_sdance
 
 ## Measured guides
 
