@@ -8,15 +8,15 @@ current rate.
 ## Seedance 2.0 Fast (token billing)
 
 Five measured 5-second 720p 16:9 clips each returned `{"usage":{"completion_tokens":108900}}`.
-At $3.080001 per 1M output tokens that is **$0.3354 per clip** (about $0.067 per second):
+At $3.36 per 1M output tokens (checked 2026-12-24) that is **$0.3659 per clip** (about $0.073 per second):
 
 ```text
-108,900 / 1,000,000 x $3.080001 = $0.335412
+108,900 / 1,000,000 x $3.36 = $0.365904
 ```
 
 ```bash
-python3 seedance_cost.py 108900
-node seedance_cost.mjs 108900
+python3 seedance_cost.py 108900 3.36
+node seedance_cost.mjs 108900 3.36
 ```
 
 For a different model or token count, pass the price per 1M tokens as the second
@@ -50,15 +50,15 @@ That is $1.5000 for 100 drafts up to ~1.5K and $0.1315 for 5 redos at 2K, for a 
 
 ### Seedance 2.0 Mini: 5-second 720p clip, no video input
 
-For a 1280 x 720, 24 fps, 5-second clip, the formula gives 1280 * 720 * 24 / 1024 * 5 = 108,000 video tokens. Seedance 2.0 Mini is $1.925 per 1M output tokens without video input on ModelTunnel ($3.50 list).
+For a 1280 x 720, 24 fps, 5-second clip, the formula gives 1280 * 720 * 24 / 1024 * 5 = 108,000 video tokens. Seedance 2.0 Mini is $1.75 per 1M output tokens without video input on ModelTunnel ($3.50 list).
 
 ```bash
-python3 seedance_cost.py 108000 1.925 5
-# tokens=108,000 price_per_1m=$1.925000 cost=$0.207900
+python3 seedance_cost.py 108000 1.75 5
+# tokens=108,000 price_per_1m=$1.750000 cost=$0.189000
 # per_second=$0.041580
 ```
 
-That is $0.2079 for one 5-second clip, or $0.21 rounded ($0.38 list). Ten drafts with no retries are $2.0790, or $2.08. Seedance 2.0 is not the newest Seedance version; the 2.5 and 2.6 IDs exist with separate rates. The 108,000-token figure is formula-based for Mini; our own five runs on 2.0 Fast each reported 108,900 output tokens, so read `usage.completion_tokens` from the response.
+That is $0.189 for one 5-second clip, or $0.19 rounded ($0.38 list). Ten drafts with no retries are $1.89. Seedance 2.0 is not the newest Seedance version; the 2.5 and 2.6 IDs exist with separate rates. The 108,000-token figure is formula-based for Mini; our own five runs on 2.0 Fast each reported 108,900 output tokens, so read `usage.completion_tokens` from the response.
 
 Current prices and usage notes on ModelTunnel (readable without an account):
 
